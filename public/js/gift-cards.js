@@ -5,7 +5,7 @@
 
 // ===== بيانات الهدايا =====
 const gifts = {
-    house: { price: 500, qty: 0, label: '🏠 لبنة إعمار' },
+    house: { price: 50, qty: 0, label: '🏠 لبنة إعمار' },
     quran: { price: 3,   qty: 0, label: '📖 مصحف كريم'  },
     book:  { price: 2,   qty: 0, label: '📚 كتاب / قصة' },
     water: { price: 10,  qty: 0, label: '💧 سقيا ماء'   }
