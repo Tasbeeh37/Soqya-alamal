@@ -1,0 +1,1338 @@
+/* ===== الإعدادات العامة ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    overflow-x: hidden;
+}
+/* ===== Team Section Background ===== */
+
+.team-section {
+  position: relative;
+  background: url("../images/Rohenga.jpeg") center center / cover no-repeat;
+  padding: 100px 0;
+  color: white;
+}
+
+/* طبقة شفافة فوق الصورة */
+
+.team-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* رفع المحتوى فوق الطبقة */
+
+.team-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* شكل البادج */
+
+.badge-team {
+  /*background: #2bb3c0;*/
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background: linear-gradient(135deg, #a0e1bd 0%, #2d8653 100%);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: white !important;
+}
+
+.navbar-brand i {
+    color: #7FFFD4;
+    margin-left: 8px;
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.9) !important;
+    font-weight: 600;
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #7FFFD4 !important;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+    background: linear-gradient(135deg, #aae8c4 0%, #1a5c38 50%, #0d4a2a 100%);
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1920') center/cover;
+    opacity: 0.15;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* ===== Stats ===== */
+.stat-item {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+    padding: 20px 10px;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.2);
+}
+
+.stat-item h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #7FFFD4;
+}
+
+.stat-item p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* ===== Buttons ===== */
+.btn-donate {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 35px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+    transition: all 0.3s;
+    box-shadow: 0 5px 20px rgba(231,76,60,0.4);
+}
+
+.btn-donate:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(231,76,60,0.6);
+    color: white;
+    background: linear-gradient(135deg, #c0392b, #a93226);
+}
+
+/* ===== About Section ===== */
+.about-section {
+    background: #f8fffe;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #44986a;
+    margin-bottom: 20px;
+}
+
+.mission-box {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    border-right: 5px solid #1a5c38;
+}
+
+/* ===== Components Section ===== */
+.components-section {
+    background: linear-gradient(135deg, #f0f9f4, #e8f5e9);
+}
+
+.component-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+    border: 2px solid transparent;
+    height: 100%;
+}
+
+.component-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(26,92,56,0.15);
+    border-color: #1a5c38;
+}
+
+.card-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #1a5c38, #2d8653);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+}
+
+/* ===== Donate Section ===== */
+.donate-section {
+    background: linear-gradient(135deg, #0a3d1f 0%, #1a5c38 100%);
+}
+
+.donate-card {
+    background: white;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.form-control, .form-select {
+    font-family: 'Cairo', sans-serif;
+    border-radius: 10px;
+    border: 2px solid #e0e0e0;
+    padding: 12px 15px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #1a5c38;
+    box-shadow: 0 0 0 3px rgba(26,92,56,0.1);
+}
+
+.form-label {
+    font-family: 'Cairo', sans-serif;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.total-amount-box {
+    background: linear-gradient(135deg, #1a5c38, #2d8653);
+    border-radius: 10px;
+    padding: 14px 20px;
+    text-align: center;
+}
+
+.total-amount-box span {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+/* ===== Recent Donations ===== */
+.donation-item {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    border-right: 4px solid #1a5c38;
+    transition: transform 0.3s;
+}
+
+.donation-item:hover {
+    transform: translateX(-5px);
+}
+
+/* ===== Footer ===== */
+.footer {
+    background: linear-gradient(135deg, #0a3d1f, #1a5c38);
+    color: white;
+}
+
+.footer p {
+    color: rgba(255,255,255,0.9);
+}
+
+/* ===== Success Alert ===== */
+.success-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.success-box {
+    background: white;
+    border-radius: 25px;
+    padding: 50px;
+    text-align: center;
+    max-width: 450px;
+    animation: slideUp 0.4s ease;
+}
+
+.success-icon {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #1a5c38, #2d8653);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 3rem;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* ===== Smooth Scroll ===== */
+html {
+    scroll-behavior: smooth;
+}
+/* ===== Cards Design ===== */
+
+.card{
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+
+/* ===== Gift Card Preview ===== */
+
+.preview{
+background:white;
+border-radius:15px;
+box-shadow:0 0 15px #ccc;
+max-width:400px;
+margin:auto;
+padding:20px;
+}
+/* ===== Gift Cards ===== */
+
+.gift-card{
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+text-align:center;
+
+margin-bottom:20px;
+
+transition:.3s;
+
+}
+
+
+.gift-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+
+}
+
+
+.gift-card h4{
+
+color:#1aa3b0;
+
+}
+
+
+.gift-card p{
+
+font-size:20px;
+
+font-weight:bold;
+
+}
+.top-img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border-radius: 15px;
+    transition: transform 0.3s ease;  /* ← هذا السطر مهم للـ hover */
+}
+
+.top-img:hover {
+    transform: scale(1.05);
+}
+
+.gallery.container {
+    padding-top: 100px !important;  /* مسافة من الـ navbar */
+}
+
+.gallery .row {
+    align-items: center;  /* محاذاة الصور عمودياً */
+}
+
+
+.gallery-img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+border-radius:12px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+
+transition:0.4s;
+
+}
+
+.project-img{
+width:100%;
+max-height:500px;
+object-fit:cover;
+border-radius:20px;
+}
+
+/* حركة عند المرور */
+
+.gallery-img:hover{
+
+transform:scale(1.05);
+
+}
+/*card*/
+.gift-section{
+background:#f8fbff;
+padding:60px 20px;
+}
+
+.gift-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+text-align:center;
+transition:0.3s;
+cursor:pointer;
+}
+
+.gift-card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 20px 35px rgba(0,0,0,0.15);
+}
+
+.gift-card h4{
+color:#2bb3c0;
+font-weight:bold;
+}
+
+.price{
+font-size:20px;
+font-weight:bold;
+color:#444;
+}
+
+.gift-preview{
+background:linear-gradient(135deg,#2bb3c0,#6dd5ed);
+color:white;
+border-radius:20px;
+max-width:400px;
+margin:auto;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.animate {
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.show {
+opacity:1;
+transform:translateY(0);
+}
+
+/* ===== قصص إنسانية ===== */
+.story-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+    border-right: 5px solid #1a5c38;
+    transition: all 0.3s;
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+.story-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(26,92,56,0.15);
+}
+
+.story-card h5 {
+    color: #1a5c38;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.story-card p {
+    color: #555;
+    line-height: 2;
+    font-size: 1rem;
+}
+
+/* صور القصص */
+img.story {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* ===== معرض الصور ===== */
+.gallery-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.03);
+}
+
+/* ===== Animation ===== */
+.animate {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.animate:nth-child(1) { animation-delay: 0.1s; }
+.animate:nth-child(2) { animation-delay: 0.3s; }
+.animate:nth-child(3) { animation-delay: 0.5s; }
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== عنوان الصفحة ===== */
+.gallery.container {
+    padding-top: 100px !important;
+}
+
+section.container h2 {
+    color: #1a5c38;
+    font-weight: 800;
+    font-size: 2.2rem;
+}
+
+section.container h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, #1a5c38, #2d8653);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+/*gifts card*/
+/* =============================================
+   بطاقات الإهداء | سقيا الأمل
+   gift-cards.css
+   ============================================= */
+
+:root {
+    --green-dark:  #0a3d1f;
+    --green-main:  #1a5c38;
+    --green-light: #2d8653;
+    --green-pale:  #e8f5e9;
+    --gold:        #f0c040;
+    --red-soft:    #e74c3c;
+    --white:       #ffffff;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #f4faf6;
+    direction: rtl;
+}
+
+/* ===== Hero ===== */
+.gift-hero {
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-main) 60%, #1b7a45 100%);
+    padding: 130px 0 70px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+}
+
+.gift-hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; left: -80px;
+    width: 320px; height: 320px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+}
+
+.gift-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; right: -60px;
+    width: 250px; height: 250px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+}
+
+.gift-hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    text-shadow: 0 2px 15px rgba(0,0,0,0.3);
+}
+
+.gift-hero p {
+    font-size: 1.2rem;
+    opacity: 0.88;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 2;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50px;
+    padding: 8px 22px;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    backdrop-filter: blur(6px);
+}
+
+/* ===== Section Label ===== */
+.gift-cards-section {
+    padding: 60px 0 40px;
+}
+
+.section-label {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-label h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--green-main);
+}
+
+.section-label h2::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--green-main), var(--green-light));
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+.section-label p {
+    color: #666;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* ===== Gift Cards ===== */
+.gift-card {
+    background: white;
+    border-radius: 22px;
+    padding: 30px 22px;
+    text-align: center;
+    box-shadow: 0 6px 28px rgba(0,0,0,0.07);
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.gift-card::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0; left: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--green-main), var(--green-light));
+    border-radius: 22px 22px 0 0;
+}
+
+.gift-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--green-light);
+    box-shadow: 0 16px 40px rgba(26,92,56,0.18);
+}
+
+.gift-card.selected {
+    border-color: var(--green-main);
+    background: linear-gradient(135deg, #f0fdf4, #e8f5e9);
+    box-shadow: 0 10px 35px rgba(26,92,56,0.2);
+}
+
+.gift-card.selected::after {
+    content: '✓';
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    width: 28px;
+    height: 28px;
+    background: var(--green-main);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.gift-icon {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.gift-card h4 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--green-dark);
+    margin-bottom: 8px;
+}
+
+.gift-card .price {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--green-main);
+    margin: 8px 0;
+}
+
+.gift-card small {
+    color: #777;
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.7;
+    display: block;
+}
+
+/* ===== Quantity Counter ===== */
+.qty-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.qty-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid var(--green-main);
+    background: white;
+    color: var(--green-main);
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-btn:hover {
+    background: var(--green-main);
+    color: white;
+}
+
+.qty-num {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--green-dark);
+    min-width: 24px;
+    text-align: center;
+}
+
+/* ===== Total Bar ===== */
+.total-bar {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    color: white;
+    border-radius: 18px;
+    padding: 22px 35px;
+    text-align: center;
+    margin: 40px 0 20px;
+    box-shadow: 0 8px 30px rgba(10,61,31,0.25);
+}
+
+.total-bar h3 {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    margin-bottom: 5px;
+}
+
+.total-bar .total-num {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #7FFFD4;
+}
+
+.total-bar .total-unit {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* ===== Form Section ===== */
+.form-section {
+    background: white;
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 6px 28px rgba(0,0,0,0.07);
+    margin-bottom: 30px;
+}
+
+.form-section h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--green-main);
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--green-pale);
+}
+
+.form-section h3 i {
+    margin-left: 8px;
+}
+
+.form-control {
+    font-family: 'Cairo', sans-serif;
+    border-radius: 12px;
+    border: 2px solid #e5e5e5;
+    padding: 12px 16px;
+    font-size: 0.98rem;
+    transition: border-color 0.3s;
+    background: #fafafa;
+}
+
+.form-control:focus {
+    border-color: var(--green-main);
+    box-shadow: 0 0 0 3px rgba(26,92,56,0.1);
+    background: white;
+}
+
+.form-label {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    color: #444;
+    margin-bottom: 7px;
+    font-size: 0.95rem;
+}
+
+.whatsapp-hint {
+    display: block;
+    margin-top: 6px;
+    background: #f0fff4;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border-right: 3px solid #25D366;
+    color: #333;
+    font-size: 0.82rem;
+}
+
+/* ===== Preview Section ===== */
+.preview-section {
+    background: white;
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 6px 28px rgba(0,0,0,0.07);
+    margin-bottom: 30px;
+}
+
+.preview-section h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--green-main);
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--green-pale);
+}
+
+.gift-preview-card {
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-main) 50%, #1b7a45 100%);
+    border-radius: 20px;
+    padding: 40px 35px;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.gift-preview-card::before {
+    content: '💧';
+    position: absolute;
+    font-size: 8rem;
+    opacity: 0.06;
+    top: -20px;
+    right: -20px;
+}
+
+.gift-preview-card::after {
+    content: '🌿';
+    position: absolute;
+    font-size: 6rem;
+    opacity: 0.06;
+    bottom: -10px;
+    left: -10px;
+}
+
+.gift-preview-card .preview-to {
+    font-size: 0.9rem;
+    opacity: 0.75;
+    margin-bottom: 6px;
+}
+
+.gift-preview-card .preview-name {
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+    color: #7FFFD4;
+}
+
+.gift-preview-card .preview-msg {
+    font-size: 1rem;
+    opacity: 0.9;
+    line-height: 1.9;
+    max-width: 380px;
+    margin: 0 auto 16px;
+}
+
+.gift-preview-card .preview-footer {
+    font-size: 0.82rem;
+    opacity: 0.65;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 12px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.preview-selected-gifts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 10px 0 18px;
+}
+
+.preview-gift-tag {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 50px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    backdrop-filter: blur(4px);
+}
+
+/* ===== Donate Final Button ===== */
+.donate-final {
+    background: linear-gradient(135deg, #f0fdf4, #e0f7e9);
+    border-radius: 22px;
+    padding: 40px;
+    text-align: center;
+    border: 2px dashed #a8d5b5;
+    margin-bottom: 50px;
+}
+
+.donate-final p {
+    color: #555;
+    margin-top: 15px;
+    font-size: 0.97rem;
+}
+
+.btn-donate-final {
+    background: linear-gradient(135deg, var(--green-main), var(--green-light));
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 16px 50px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    font-family: 'Cairo', sans-serif;
+    transition: all 0.3s;
+    box-shadow: 0 6px 25px rgba(26,92,56,0.4);
+    cursor: pointer;
+}
+
+.btn-donate-final:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 35px rgba(26,92,56,0.5);
+    color: white;
+}
+
+/* ===== Recent Donations ===== */
+.donation-item {
+    background: white;
+    border-radius: 15px;
+    padding: 18px 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    border-right: 4px solid var(--green-main);
+    transition: transform 0.3s;
+}
+
+.donation-item:hover {
+    transform: translateX(-4px);
+}
+
+/* ===== Animations ===== */
+.fade-up {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.fade-up:nth-child(1) { animation-delay: 0.1s; }
+.fade-up:nth-child(2) { animation-delay: 0.2s; }
+.fade-up:nth-child(3) { animation-delay: 0.3s; }
+.fade-up:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Footer ===== */
+.footer {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.footer p { color: rgba(255,255,255,0.85); margin: 0; }
+
+/* ===== Popup Overlay ===== */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.75);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.popup-box {
+    background: white;
+    border-radius: 24px;
+    max-width: 520px;
+    width: 100%;
+    overflow: hidden;
+    animation: slideUp 0.4s ease;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+}
+
+.popup-header {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    padding: 30px 30px 25px;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.popup-close {
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    background: rgba(255,255,255,0.15);
+    border: none;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.popup-close:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+.popup-body {
+    padding: 28px 30px;
+}
+
+.popup-info-block {
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+}
+
+.popup-info-block.green {
+    background: #f0fdf4;
+    border-right: 4px solid var(--green-main);
+}
+
+.popup-info-block.grey {
+    background: #fafafa;
+    border: 1px solid #e5e5e5;
+}
+
+.popup-info-label {
+    color: #888;
+    font-size: 0.82rem;
+    margin: 0 0 4px;
+}
+
+.popup-info-value {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--green-dark);
+    margin: 0;
+}
+
+.popup-info-value.whatsapp {
+    color: #25D366;
+    direction: ltr;
+    text-align: right;
+}
+
+.popup-total-block {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    border-radius: 14px;
+    padding: 14px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.popup-total-block span.label {
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.popup-total-block span.value {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #7FFFD4;
+}
+
+.popup-gifts-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.popup-gift-tag {
+    background: #e8f5e9;
+    color: var(--green-main);
+    border-radius: 50px;
+    padding: 5px 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border: 1px solid #c8e6c9;
+}
+
+.popup-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-edit {
+    flex: 1;
+    padding: 13px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    background: white;
+    color: #555;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-edit:hover { background: #f5f5f5; }
+
+.btn-confirm {
+    flex: 2;
+    padding: 13px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--green-main), var(--green-light));
+    color: white;
+    font-family: 'Cairo', sans-serif;
+    font-size: 1rem;
+    font-weight: 800;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 5px 20px rgba(26,92,56,0.35);
+    transition: all 0.3s;
+}
+
+.btn-confirm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(26,92,56,0.45);
+    color: white;
+}
+
+/* ===== Success Popup ===== */
+.success-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.8);
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-box {
+    background: white;
+    border-radius: 24px;
+    max-width: 420px;
+    width: 90%;
+    padding: 45px 35px;
+    text-align: center;
+    animation: slideUp 0.4s ease;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+}
+
+.success-icon {
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, var(--green-main), var(--green-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2.5rem;
+}
+
+.success-box h3 {
+    color: var(--green-dark);
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.success-phone-badge {
+    background: #f0fff4;
+    border-radius: 12px;
+    padding: 10px 18px;
+    margin-bottom: 20px;
+    border: 1px solid #c8e6c9;
+    font-weight: 700;
+    color: #25D366;
+    direction: ltr;
+}
+
+.success-note {
+    background: #f0fdf4;
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin-bottom: 25px;
+    border: 1px solid #c8e6c9;
+    color: var(--green-main);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.btn-done {
+    background: linear-gradient(135deg, var(--green-main), var(--green-light));
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 13px 40px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(26,92,56,0.35);
+    transition: all 0.3s;
+}
+
+.btn-done:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(26,92,56,0.45);
+}
+
+/* ===== Animations ===== */
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .gift-hero h1    { font-size: 2rem; }
+    .form-section,
+    .preview-section { padding: 25px 20px; }
+    .total-bar .total-num { font-size: 2rem; }
+    .popup-box       { max-width: 100%; }
+    .popup-actions   { flex-direction: column; }
+}

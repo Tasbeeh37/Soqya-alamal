@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قصص إنسانية | سقيا الأمل</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+        /* ===== Gallery ===== */
+        .gallery {
+            padding-top: 100px !important;
+            background: #f4faf6;
+        }
+
+        .top-img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background: #f5f5f5;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .top-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ===== عنوان القصص ===== */
+        .stories-section {
+            background: #f4faf6;
+            padding: 60px 0;
+        }
+
+        .stories-section h2 {
+            color: #1a5c38;
+            font-weight: 800;
+            font-size: 2.2rem;
+        }
+
+        .stories-section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #1a5c38, #2d8653);
+            margin: 14px auto 0;
+            border-radius: 2px;
+        }
+
+        /* ===== Story Card ===== */
+        .story-card {
+            background: white;
+            border-radius: 20px;
+            padding: 28px 24px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            border-right: 5px solid #1a5c38;
+            transition: all 0.3s;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .story-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(26,92,56,0.15);
+            border-right-color: #e74c3c;
+        }
+
+        .story-icon {
+            font-size: 2.5rem;
+            margin-bottom: 14px;
+            display: block;
+        }
+
+        .story-card h5 {
+            color: #1a5c38;
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .story-card p {
+            color: #555;
+            line-height: 2;
+            font-size: 0.97rem;
+            flex-grow: 1;
+        }
+
+        .story-card .story-badge {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #1a5c38;
+            border-radius: 50px;
+            padding: 4px 14px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            border: 1px solid #c8e6c9;
+        }
+
+        img.story {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 18px;
+        }
+
+        /* ===== Animate ===== */
+        .animate {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        .animate:nth-child(1) { animation-delay: 0.1s; }
+        .animate:nth-child(2) { animation-delay: 0.25s; }
+        .animate:nth-child(3) { animation-delay: 0.4s; }
+        .animate:nth-child(4) { animation-delay: 0.55s; }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== CTA ===== */
+        .cta-section {
+            background: linear-gradient(135deg, #0a3d1f, #1a5c38);
+            padding: 60px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .cta-section h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .cta-section p {
+            opacity: 0.85;
+            font-size: 1.05rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-cta {
+            background: white;
+            color: #1a5c38;
+            border: none;
+            border-radius: 50px;
+            padding: 14px 45px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            font-family: 'Cairo', sans-serif;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            display: inline-block;
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            color: #0a3d1f;
+        }
+
+        /* ===== Footer ===== */
+        .footer {
+            background: linear-gradient(135deg, #0a3d1f, #1a5c38);
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+        }
+
+        .footer p { color: rgba(255,255,255,0.85); margin: 0; }
+
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="fas fa-hand-holding-water"></i> سقيا الأمل
+        </a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">🏠 الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#">📖 قصص إنسانية</a></li>
+                <li class="nav-item"><a class="nav-link" href="gift-cards.html">💝 بطاقات الإهداء</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://kaaf.net/vch12">🤲 تبرع الآن</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Gallery -->
+<section class="gallery py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <img src="images/kaaf.jpeg" class="top-img" alt="كاف الإنسانية">
+            </div>
+            <div class="col-md-4">
+                <img src="images/logo.jpeg" class="top-img" alt="سقيا الأمل">
+            </div>
+            <div class="col-md-4">
+                <img src="images/img2.jpeg" class="top-img" alt="الروهينغا">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stories -->
+<section class="stories-section">
+    <div class="container">
+
+        <h2 class="text-center mb-5">📖 قصص إنسانية</h2>
+
+        <div class="row g-4">
+
+            <!-- قصة 1: أسرة بلا مأوى -->
+            <div class="col-md-6 col-lg-3 animate">
+                <div class="story-card">
+                    <span class="story-icon">🏠</span>
+                    <span class="story-badge">المأوى والأمان</span>
+                    <h5>أسرة بلا مأوى</h5>
+                    <p>
+                        بعد سنوات من النزوح، تعيش هذه الأسرة في كوخ من القماش لا يقيها
+                        حرّ الصيف ولا برد الشتاء. الأطفال ينامون على الأرض والأمهات
+                        يبكين في صمت. مساهمتك قد تمنحهم بيتاً آمناً يحفظ كرامتهم.
+                    </p>
+                    <img class="story" src="images/family.jpeg" alt="أسرة بلا مأوى">
+                </div>
+            </div>
+
+            <!-- قصة 2: طفل يبحث عن التعليم -->
+            <div class="col-md-6 col-lg-3 animate">
+                <div class="story-card">
+                    <span class="story-icon">📚</span>
+                    <span class="story-badge">التعليم والمستقبل</span>
+                    <h5>طفل يبحث عن التعليم</h5>
+                    <p>
+                        عمر لم يتجاوز الثامنة، يمشي كيلومترات يومياً بحثاً عن مدرسة
+                        تقبله. أطفال الروهينغا يحلمون بالقلم والكتاب، لكن المخيم لا
+                        يملك مدرسة واحدة. بناء مدرسة يعني مستقبلاً جديداً لمئة طفل.
+                    </p>
+                    <img class="story" src="images/AIkids (3).jpeg" alt="طفل يبحث عن التعليم">
+                </div>
+            </div>
+
+            <!-- قصة 3: الحصول على الماء النظيف -->
+            <div class="col-md-6 col-lg-3 animate">
+                <div class="story-card">
+                    <span class="story-icon">💧</span>
+                    <span class="story-badge">الماء والحياة</span>
+                    <h5>قطرة ماء تساوي حياة</h5>
+                    <p>
+                        فاطمة تمشي كل صباح أكثر من ساعة لتملأ جرّتها من بركة ملوّثة.
+                        أطفالها يمرضون والطبيب بعيد. في مخيمات الروهينغا، الماء النظيف
+                        رفاهية لا يجدها الكثيرون. بئر واحدة تكفي لإنقاذ مئات الأرواح
+                        وإعادة الصحة لأسر بأكملها.
+                    </p>
+                    <img class="story" src="images/water.jpeg" alt="الحصول على الماء النظيف">
+                </div>
+            </div>
+
+            <!-- قصة 4: أداء العبادة -->
+            <div class="col-md-6 col-lg-3 animate">
+                <div class="story-card">
+                    <span class="story-icon">🕌</span>
+                    <span class="story-badge">العبادة والهوية</span>
+                    <h5>أين نصلي يا أبي؟</h5>
+                    <p>
+                        سألت ابنة الشيخ أحمد ذات يوم: "أين نصلي يا أبي؟" فلم يجد
+                        جواباً. المخيم لا يملك مسجداً، والمسلمون يصلّون في العراء
+                        تحت المطر والشمس الحارقة. المسجد ليس بناءً فقط، بل هو هوية
+                        وروح وأمان يحفظ للجماعة دينها وكرامتها بين الأمم.
+                    </p>
+                    <img class="story" src="images/pray.jpeg" alt="أداء العبادة">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <h3>💚 كن سبباً في تغيير حياة إنسان</h3>
+        <p>تبرعك مهما كان صغيراً يصنع فرقاً حقيقياً</p>
+        <a href="https://kaaf.net/vch12" target="_blank" class="btn-cta">
+            <i class="fas fa-heart me-2"></i> تبرع الآن
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>
+            <i class="fas fa-hand-holding-water"></i>
+            <strong> سقيا الأمل</strong> — منصة إنسانية لدعم مسلمي الروهينغا
+        </p>
+        <p class="mt-1" style="opacity:0.6; font-size:0.85rem;">
+            بإشراف كاف الإنسانية | تحدي المتطوعين 2026
+        </p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
